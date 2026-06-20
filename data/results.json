@@ -1,0 +1,83 @@
+{
+  "2026-06-08": {
+    "status": "pending",
+    "picks": [
+      {
+        "match": "UAI Urquiza vs Liniers",
+        "market": "Corners Over 8.5",
+        "odds": 1.41,
+        "confidence": 71.0,
+        "result": "pending"
+      },
+      {
+        "match": "Berazategui vs Juventud Unida",
+        "market": "Corners Over 10.5",
+        "odds": 1.41,
+        "confidence": 71.0,
+        "result": "pending"
+      },
+      {
+        "match": "\u00c4ngelholm vs BK Olympic",
+        "market": "Corners Over 8.5",
+        "odds": 1.41,
+        "confidence": 71.0,
+        "result": "pending"
+      }
+    ],
+    "combined_odds": 2.8
+  },
+  "2026-06-10": {
+    "status": "pending",
+    "picks": [
+      {
+        "match": "Detroit City FC vs El Paso Locomotive",
+        "market": "Corners Over 8.5",
+        "odds": 1.25,
+        "confidence": 80.0,
+        "result": "pending"
+      },
+      {
+        "match": "Tampa Bay Rowdies vs Charleston Battery",
+        "market": "Corners Over 10.5",
+        "odds": 1.41,
+        "confidence": 71.0,
+        "result": "pending"
+      }
+    ],
+    "combined_odds": 1.76
+  },
+  "2026-06-20": {
+    "status": "pending",
+    "picks": [
+      {
+        "match": "Turkey vs Paraguay",
+        "market": "Over 1.5 Goals",
+        "odds": 1.25,
+        "confidence": 80.0,
+        "result": "pending"
+      },
+      {
+        "match": "Brooklyn FC vs Tampa Bay Rowdies",
+        "market": "Over 1.5 Goals",
+        "odds": 1.33,
+        "confidence": 75.0,
+        "result": "pending"
+      },
+      {
+        "match": "Brazil vs Haiti",
+        "market": "Corners Over 8.5",
+        "odds": 1.41,
+        "confidence": 71.0,
+        "result": "pending"
+      },
+      {
+        "match": "Germany vs Ivory Coast",
+        "market": "Over 2.5 Goals",
+        "odds": 1.56,
+        "confidence": 64.0,
+        "result": "pending"
+      }
+    ],
+    "combined_odds": 3.66
+  }
+}
